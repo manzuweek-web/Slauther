@@ -1,0 +1,22 @@
+{
+  "Id": "04_slot_slaughterboy",
+  "RosterNumber": 4,
+  "DisplayName": "SLAUGHTER-BOY #04",
+  "Archetype": "Slot Classificato — Bunker Slug (6° Rapper)",
+  "FightingStyles": [
+    "Stile Unico #04 (Da Definire)"
+  ],
+  "AttackStat": 3,
+  "DefenseStat": 3,
+  "StaminaStat": 3,
+  "SmokeTrait": 1,
+  "SmokeDrainMultiplier": 1.0,
+  "SmokeNote": "Dossier sigillato nel Bunker Slug. Imposta IsPlaceholderSlot=false e aggiungi le mosse uniche per sbloccare questo Slaughter-boy.",
+  "PrimaryColorHex": "#64748B",
+  "AccentColorHex": "#38BDF8",
+  "IsUnlocked": false,
+  "IsPlaceholderSlot": true,
+  "BunkerBio": "Membro della crew Slaughter-boy legato ai segnali radio anomali provenienti dalla SlaughterHouse. Profilo pronto per essere completato.",
+  "SignatureStage": "Corridoio Liminale — SlaughterHouse",
+  "Moves": []
+}

@@ -1,0 +1,22 @@
+{
+  "Id": "02_slot_slaughterboy",
+  "RosterNumber": 2,
+  "DisplayName": "SLAUGHTER-BOY #02",
+  "Archetype": "Slot Classificato — Bunker Slug (5° Rapper)",
+  "FightingStyles": [
+    "Stile Unico #02 (Da Definire)"
+  ],
+  "AttackStat": 3,
+  "DefenseStat": 3,
+  "StaminaStat": 3,
+  "SmokeTrait": 0,
+  "SmokeDrainMultiplier": 1.0,
+  "SmokeNote": "Dossier sigillato nel Bunker Slug. Imposta IsPlaceholderSlot=false e aggiungi le mosse uniche per sbloccare questo Slaughter-boy.",
+  "PrimaryColorHex": "#64748B",
+  "AccentColorHex": "#F43F5E",
+  "IsUnlocked": false,
+  "IsPlaceholderSlot": true,
+  "BunkerBio": "Uno dei 7 rapper Slaughter-boy sopravvissuti all'inverno post-nucleare nel bunker segreto Slug. Identita e stile di combattimento in fase di declassificazione.",
+  "SignatureStage": "Bunker Slug — Settore 02",
+  "Moves": []
+}

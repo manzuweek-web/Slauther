@@ -1,0 +1,22 @@
+{
+  "Id": "06_slot_slaughterboy",
+  "RosterNumber": 6,
+  "DisplayName": "SLAUGHTER-BOY #06",
+  "Archetype": "Slot Classificato — Bunker Slug (7° Rapper)",
+  "FightingStyles": [
+    "Stile Unico #06 (Da Definire)"
+  ],
+  "AttackStat": 3,
+  "DefenseStat": 3,
+  "StaminaStat": 3,
+  "SmokeTrait": 2,
+  "SmokeDrainMultiplier": 1.0,
+  "SmokeNote": "Dossier sigillato nel Bunker Slug. Imposta IsPlaceholderSlot=false e aggiungi le mosse uniche per sbloccare questo Slaughter-boy.",
+  "PrimaryColorHex": "#64748B",
+  "AccentColorHex": "#A855F7",
+  "IsUnlocked": false,
+  "IsPlaceholderSlot": true,
+  "BunkerBio": "Ultimo dei 7 rapper Slaughter-boy emerso dall'inverno post-nucleare tra Corporazioni, alieni, mutanti e zombie.",
+  "SignatureStage": "Tetto Innevato — Torre Corporativa",
+  "Moves": []
+}
